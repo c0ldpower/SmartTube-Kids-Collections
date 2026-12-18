@@ -1,0 +1,6 @@
+id,name,description,language,age_min,age_max,category,version,file
+science-en,Science for Kids,"Experiments, space and nature",en,5,10,Science,1,english/science.csv
+animals-en,Animals,Wildlife and nature,en,6,11,Nature,1,english/animals.csv
+cartoons-en,Cartoons,Animated stories,en,4,7,Cartoons,1,english/cartoons.csv
+songs-bg,Български песнички,Детски песни на български,bg,4,8,Музика,1,bulgarian/songs.csv
+animation,Animation samples,"Preview before approval, includes slapstick",und,8,12,Animation,1,international/animation.csv
