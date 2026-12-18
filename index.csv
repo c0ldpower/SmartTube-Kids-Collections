@@ -1,6 +1,41 @@
-id,name,description,language,age_min,age_max,category,version,file
-science-en,Science for Kids,"Experiments, space and nature",en,5,10,Science,1,english/science.csv
-animals-en,Animals,Wildlife and nature,en,6,11,Nature,1,english/animals.csv
-cartoons-en,Cartoons,Animated stories,en,4,7,Cartoons,1,english/cartoons.csv
-songs-bg,Български песнички,Детски песни на български,bg,4,8,Музика,1,bulgarian/songs.csv
-animation,Animation samples,"Preview before approval, includes slapstick",und,8,12,Animation,1,international/animation.csv
+﻿id,name,description,language,age_min,age_max,category,version,file
+science-en,Science for Kids,"Channels about everyday questions, experiments and how things work.",en,7,10,Science,2,english/science.csv
+animals-en,Animals and nature,Wildlife channels with real animals and animated adventures. Some scenes show predators.,en,6,10,Nature,2,english/animals.csv
+cartoons-en,Cartoons,"Family life, imaginative play and farmyard comedy. Full channels.",en,5,8,Stories,2,english/cartoons.csv
+maths-en,Numbers and patterns,"Count, spot patterns and explore simple sums with songs and stories.",en,5,8,Maths,1,english/maths.csv
+reading-en,Phonics and reading,"Letter sounds, blending and spelling. Full learning channels.",en,5,8,Reading,1,english/reading.csv
+books-en,Story time,Picture books read aloud and stories from a children's reading charity.,en,5,10,Reading,1,english/books.csv
+art-en,"Draw, fold and make",Guided drawing and paper crafts. Help younger children with tools.,en,6,10,Art,1,english/art.csv
+move-en,Movement breaks,"Choose a stretch, a dance or a short active break. Clear space first.",en,5,9,Movement,1,english/move.csv
+songs-en,Sing and learn,"Action songs, counting and vocabulary for early learners.",en,5,7,Music,1,english/songs.csv
+world-en,Discover our world,"Places, history and geography through lessons and songs.",en,7,10,Geography,1,english/world.csv
+undersea-en,Underwater adventures,A rescue crew explores the sea. Two selected shark videos follow the channel.,en,5,8,Nature,1,english/undersea.csv
+space-en,A trip through space,"Four videos on rocky planets, dwarf planets and the Moon.",en,6,10,Space,1,english/space.csv
+garden-en,From seed to fruit,"Three videos on bees, pollination and how plants make food.",en,7,10,Science,1,english/garden.csv
+earth-en,Water and volcanoes,Follow water on its journey and look inside volcanoes. Selected videos.,en,6,10,Science,1,english/earth.csv
+dinosaurs-en,Dinosaurs and fast animals,Two dinosaur introductions and a Wild Kratts cheetah story.,en,7,10,Nature,1,english/dinosaurs.csv
+paper-en,"A kitten, a mouse and a boomerang",Three projects with pencil and paper. Pause to follow along.,en,6,10,Art,1,english/paper.csv
+readaloud-en,Two picture books,Read along with Library Lion and The Rainbow Fish. Videos only.,en,5,8,Reading,1,english/readaloud.csv
+fractions-en,First steps with fractions,An introduction to fractions followed by two extension lessons to try together.,en,9,10,Maths,1,english/fractions.csv
+ocean-en,Ocean yoga stories,Two guided adventures with sea creatures. Make room to move.,en,5,8,Movement,1,english/ocean.csv
+songs-bg,Български песнички,"Канали с детски песни, анимация и игри за най-малките ученици.",bg,5,8,Музика,2,bulgarian/songs.csv
+stories-bg,Време за приказки,Три приказки за слушане и гледане. Обсъдете героите заедно.,bg,6,10,Приказки,1,bulgarian/stories.csv
+learn-bg,Малки откриватели,"Канали с кратки уроци, песни и любопитни факти за света.",bg,5,8,Познание,1,bulgarian/learn.csv
+letters-bg,От А до Я,"Азбуката, звуковете и изписването на ръкописните букви.",bg,5,7,Български език,1,bulgarian/letters.csv
+reading-bg,Срички и четене,Разделяне на думи на срички и кратък текст с въпроси.,bg,6,8,Български език,1,bulgarian/reading.csv
+words-bg,Игри с думите,Видове съществителни имена и съгласуване с прилагателни.,bg,8,10,Български език,1,bulgarian/words.csv
+numbers-bg,Първи сметки,"Числата в песен, събиране и изваждане до 20.",bg,6,8,Математика,1,bulgarian/numbers.csv
+multiply-bg,Умножение и деление,От първите примери за умножение до връзката с делението.,bg,7,10,Математика,1,bulgarian/multiply.csv
+nature-bg,Природата около нас,"Промени в природата, растения и тела. Кратки училищни уроци.",bg,7,10,Природа,1,bulgarian/nature.csv
+animals-bg,Животните в песни,"Горски и селски животни, малки животни и една лястовичка.",bg,5,7,Природа,1,bulgarian/animals.csv
+space-bg,Космическо пътешествие,Три разходки из Слънчевата система с различна продължителност.,bg,6,10,Космос,1,bulgarian/space.csv
+bulgaria-bg,Опознай България,"Родината, българските реки и планини.",bg,7,10,География,1,bulgarian/bulgaria.csv
+traditions-bg,История и традиции,"Васил Левски, народните носии и обичаите на Сирни Заговезни.",bg,8,10,Култура,1,bulgarian/traditions.csv
+folk-bg,Народни песни за деца,Три народни песни за слушане и разучаване у дома.,bg,5,10,Музика,1,bulgarian/folk.csv
+winter-bg,Зимни песни,Снежен човек и първият сняг на Шаро.,bg,5,8,Музика,1,bulgarian/winter.csv
+draw-bg,Рисуваме заедно,"Нарисувайте коте, калинка и къща стъпка по стъпка.",bg,5,9,Рисуване,1,bulgarian/draw.csv
+move-bg,Хайде да се раздвижим,"Загряване, подскоци и упражнения у дома. Освободете място за движение.",bg,5,9,Движение,1,bulgarian/move.csv
+safety-bg,Безопасно на пътя,Уроци за безопасно движение и пресичане. Гледайте с възрастен.,bg,6,10,Безопасност,1,bulgarian/safety.csv
+health-bg,Здраве и хранене,Два урока за грижата за здравето и храненето.,bg,7,10,Човекът и обществото,1,bulgarian/health.csv
+channels-bg,"Четене, приказки и рисуване","Три канала за букви, приказки и първи рисунки.",bg,5,9,Творчество,1,bulgarian/channels.csv
+animation,Animated shorts,Two Blender shorts. Preview first for slapstick bullying in Big Buck Bunny and tense scenes in Spring.,und,8,10,Animation,2,international/animation.csv
