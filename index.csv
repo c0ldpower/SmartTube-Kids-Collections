@@ -40,3 +40,4 @@ health-bg,Здраве и хранене,Два урока за грижата �
 channels-bg,"Четене, приказки и рисуване","Три канала за букви, приказки и първи рисунки.",bg,5,9,Творчество,1,bulgarian/channels.csv
 animation,Animated shorts,Two Blender shorts. Preview first for slapstick bullying in Big Buck Bunny and tense scenes in Spring.,und,8,10,Animation,2,international/animation.csv
 piano,Piano play-along tutorials,Follow falling notes from nursery rhymes to easy film and pop songs. Start with slow practice. Parents should preview song choices.,und,7,10,Music,2,international/piano.csv
+electric-guitar-en,Electric guitar for kids,Start with electric guitar parts and amp controls. Try one-string riffs and power chords. Channels also cover general guitar skills and songs for all ages.,en,7,10,Music,1,english/electric-guitar.csv
