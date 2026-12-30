@@ -4,7 +4,7 @@ For ages 5 to 10. Age ranges are suggestions. A video link approves one video. A
 
 За деца от 5 до 10 години. Възрастта е ориентировъчна. При одобряване на канал се включват и бъдещите му видеоклипове. Прегледайте избора си в родителското меню. Ако искате само отделни видеоклипове, не одобрявайте целия канал.
 
-Piano channel identities checked separately through YouTube search results. Original YouTube metadata checked on 18 December 2026. No full viewing or device playback review. Availability varies by region. The animation list now contains only two short films. Peppa Pig remains in the English cartoons list.
+Electric guitar entries were selected from YouTube descriptions. The channels also teach general guitar skills. Piano channel identities checked separately through YouTube search results. Original YouTube metadata checked on 18 December 2026. No full viewing or device playback review. Availability varies by region. The animation list now contains only two short films. Peppa Pig remains in the English cartoons list.
 
 | Collection | Ages | Channels | Videos |
 |---|---|---|---|
@@ -47,6 +47,7 @@ Piano channel identities checked separately through YouTube search results. Orig
 | [Безопасно на пътя](bulgarian/safety.csv) | 6–10 | 0 | 3 |
 | [Здраве и хранене](bulgarian/health.csv) | 7–10 | 0 | 2 |
 | [Четене, приказки и рисуване](bulgarian/channels.csv) | 5–9 | 3 | 0 |
+| [Electric guitar for kids](english/electric-guitar.csv) | 7-10 | 5 | 7 |
 | [Piano play-along tutorials](international/piano.csv) | 7-10 | 9 | 0 |
 | [Animated shorts](international/animation.csv) | 8–10 | 0 | 2 |
 
